@@ -110,15 +110,18 @@ I'm always open to collaborations, freelance projects, research, or startup disc
   <a href="https://www.instagram.com/mohammed_ld_4"><img src="https://cdn.simpleicons.org/instagram/8b949e" width="18" alt="Instagram"/></a>&nbsp;mohammed_ld_4<br/>
   <a href="https://x.com/mohamed_ld_42"><img src="https://cdn.simpleicons.org/x/8b949e" width="18" alt="X"/></a>&nbsp;@mohamed_ld_42<br/>
   <a href="https://www.facebook.com/share/1BysrDA9pc/"><img src="https://cdn.simpleicons.org/facebook/8b949e" width="18" alt="Facebook"/></a>&nbsp;Facebook<br/>
-  <a href="https://ulys-immo-demo.vercel.app"><img src="https://cdn.simpleicons.org/vercel/8b949e" width="18" alt="Website"/></a>&nbsp;ulys-immo-demo.vercel.app
+  <a href="https://github.com/LaidiMohammed/laidimohhamed"><img src="https://cdn.simpleicons.org/github/8b949e" width="18" alt="Portfolio"/></a>&nbsp;<a href="https://github.com/LaidiMohammed/laidimohhamed">Portfolio</a><br/>
+  <a href="https://github.com/LaidiMohammed/ulys-immo"><img src="https://cdn.simpleicons.org/github/8b949e" width="18" alt="Ulys Immo"/></a>&nbsp;<a href="https://github.com/LaidiMohammed/ulys-immo">Ulys Immo</a>
 </p>
 
 ---
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=LaidiMohammed&show_icons=true&theme=radical&hide_border=true" height="165" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LaidiMohammed&layout=compact&theme=radical&hide_border=true" height="165" alt="Top Languages"/>
+  <img src="https://streak-stats.demolab.com/?user=LaidiMohammed&theme=radical&hide_border=true" height="165" alt="GitHub Stats"/>
 </div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LaidiMohammed&theme=radical" alt="Languages"/>
+</p>
 
 <p align="center">
   <i>"Building secure, intelligent systems — one project at a time."</i>
