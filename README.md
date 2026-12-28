@@ -112,9 +112,9 @@
       <sub>Log anomaly detection</sub>
     </td>
     <td align="center" width="20%">
-      <a href="https://laidimohhamed.vercel.app"><img src="assets/icons/palette.svg" width="42" alt="Portfolio"/></a><br/>
-      <b><a href="https://laidimohhamed.vercel.app">Portfolio</a></b><br/>
-      <sub>laidimohhamed.vercel.app</sub>
+      <a href="https://laidimohammed.vercel.app"><img src="assets/icons/palette.svg" width="42" alt="Portfolio"/></a><br/>
+      <b><a href="https://laidimohammed.vercel.app">Portfolio</a></b><br/>
+      <sub>laidimohammed.vercel.app</sub>
     </td>
   </tr>
 </table>
@@ -149,7 +149,7 @@ I'm always open to collaborations, freelance projects, research, or startup disc
   <a href="https://www.instagram.com/mohammed_ld_4"><img src="https://cdn.simpleicons.org/instagram/8b949e" width="18" alt="Instagram"/></a>&nbsp;mohammed_ld_4<br/>
   <a href="https://x.com/mohamed_ld_42"><img src="https://cdn.simpleicons.org/x/8b949e" width="18" alt="X"/></a>&nbsp;@mohamed_ld_42<br/>
   <a href="https://www.facebook.com/share/1BysrDA9pc/"><img src="https://cdn.simpleicons.org/facebook/8b949e" width="18" alt="Facebook"/></a>&nbsp;Facebook<br/>
-  <a href="https://laidimohhamed.vercel.app"><img src="assets/icons/palette.svg" width="18" alt="Portfolio"/></a>&nbsp;<a href="https://laidimohhamed.vercel.app">laidimohhamed.vercel.app</a>
+  <a href="https://laidimohammed.vercel.app"><img src="assets/icons/palette.svg" width="18" alt="Portfolio"/></a>&nbsp;<a href="https://laidimohammed.vercel.app">laidimohammed.vercel.app</a>
 </p>
 
 ---
