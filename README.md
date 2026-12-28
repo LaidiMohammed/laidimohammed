@@ -4,6 +4,9 @@
 
   <h1>Mohammed Laidi</h1>
   <h3>🚀 Cybersecurity Student • Freelancer • Founder of Cogito</h3>
+  <p>
+    <img src="https://readme-typing-svg.demolab.com/?lines=Cybersecurity+Student;AI+%26+SOC+Automation;Full-Stack+Developer;Founder+of+Cogito&center=true&width=600&height=30" alt="Typing"/>
+  </p>
   
   <p>
     <img src="https://img.shields.io/badge/Status-Building_the_Future-blue?style=for-the-badge"/>
@@ -80,6 +83,19 @@
 | Education | 11+ Official Diplomas & Formations |
 | Focus | Cybersecurity + AI + Data Science + Networks |
 | Status | Student + Active Freelancer |
+
+---
+
+### 🛡️ Featured Cyber & AI Projects
+
+| Project | Description |
+|---|---|
+| 🤖 [SOC AI Agent](https://github.com/LaidiMohammed/m1-soc-agent-ai) | AI SOC agent compared on UNSW-NB15 — reflex vs model vs local LLM, human-in-the-loop (no auto-blocking) |
+| 🔐 [P1 — Ethical Hacking Audit](https://github.com/LaidiMohammed/m1-ethical-hacking-audit) | OWASP Juice Shop lab — rules of engagement, passive header/cookie checks, local-only testing |
+| 🎯 [P8 — CVE Vulnerability Analysis](https://github.com/LaidiMohammed/m1-cve-vulnerability-analysis) | 300 CVEs prioritized with NVD + CISA KEV + EPSS scoring |
+| 📈 [AI Log Anomaly Detection](https://github.com/LaidiMohammed/m1-ai-log-anomaly-detection) | Master 1 AI security project — anomaly detection in logs |
+| 🏠 [Ulys Immo](https://github.com/LaidiMohammed/ulys-immo) | Real-estate web application (Next.js, TypeScript) |
+| 🎨 [Portfolio](https://github.com/LaidiMohammed/laidimohhamed) | Personal portfolio — Next.js 16, GSAP + Lenis animations |
 
 ---
 
