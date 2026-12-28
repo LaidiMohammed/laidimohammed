@@ -88,13 +88,37 @@
 
 ### 🛡️ Featured Cyber & AI Projects
 
-| Project | Description |
-|---|---|
-| 🤖 [SOC AI Agent](https://github.com/LaidiMohammed/m1-soc-agent-ai) | AI SOC agent compared on UNSW-NB15 — reflex vs model vs local LLM, human-in-the-loop (no auto-blocking) |
-| 🔐 [P1 — Ethical Hacking Audit](https://github.com/LaidiMohammed/m1-ethical-hacking-audit) | OWASP Juice Shop lab — rules of engagement, passive header/cookie checks, local-only testing |
-| 🎯 [P8 — CVE Vulnerability Analysis](https://github.com/LaidiMohammed/m1-cve-vulnerability-analysis) | 300 CVEs prioritized with NVD + CISA KEV + EPSS scoring |
-| 📈 [AI Log Anomaly Detection](https://github.com/LaidiMohammed/m1-ai-log-anomaly-detection) | Master 1 AI security project — anomaly detection in logs |
-| 🎨 [Portfolio](https://github.com/LaidiMohammed/laidimohhamed) | Personal portfolio — Next.js 16, GSAP + Lenis animations |
+<p align="center">
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <a href="https://github.com/LaidiMohammed/m1-soc-agent-ai"><img src="assets/icons/bot.svg" width="42" alt="SOC AI Agent"/></a><br/>
+      <b><a href="https://github.com/LaidiMohammed/m1-soc-agent-ai">SOC AI Agent</a></b><br/>
+      <sub>UNSW-NB15 agents compared · HITL</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://github.com/LaidiMohammed/m1-ethical-hacking-audit"><img src="assets/icons/bug.svg" width="42" alt="P1 Ethical Hacking Audit"/></a><br/>
+      <b><a href="https://github.com/LaidiMohammed/m1-ethical-hacking-audit">P1 Audit</a></b><br/>
+      <sub>Juice Shop lab · local only</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://github.com/LaidiMohammed/m1-cve-vulnerability-analysis"><img src="assets/icons/crosshair.svg" width="42" alt="P8 CVE Analysis"/></a><br/>
+      <b><a href="https://github.com/LaidiMohammed/m1-cve-vulnerability-analysis">P8 CVE</a></b><br/>
+      <sub>300 CVEs · NVD + KEV + EPSS</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://github.com/LaidiMohammed/m1-ai-log-anomaly-detection"><img src="assets/icons/activity.svg" width="42" alt="AI Log Anomaly Detection"/></a><br/>
+      <b><a href="https://github.com/LaidiMohammed/m1-ai-log-anomaly-detection">AI Log Anomaly</a></b><br/>
+      <sub>Log anomaly detection</sub>
+    </td>
+    <td align="center" width="20%">
+      <a href="https://laidimohhamed.vercel.app"><img src="assets/icons/palette.svg" width="42" alt="Portfolio"/></a><br/>
+      <b><a href="https://laidimohhamed.vercel.app">Portfolio</a></b><br/>
+      <sub>laidimohhamed.vercel.app</sub>
+    </td>
+  </tr>
+</table>
+</p>
 
 ---
 
@@ -125,7 +149,7 @@ I'm always open to collaborations, freelance projects, research, or startup disc
   <a href="https://www.instagram.com/mohammed_ld_4"><img src="https://cdn.simpleicons.org/instagram/8b949e" width="18" alt="Instagram"/></a>&nbsp;mohammed_ld_4<br/>
   <a href="https://x.com/mohamed_ld_42"><img src="https://cdn.simpleicons.org/x/8b949e" width="18" alt="X"/></a>&nbsp;@mohamed_ld_42<br/>
   <a href="https://www.facebook.com/share/1BysrDA9pc/"><img src="https://cdn.simpleicons.org/facebook/8b949e" width="18" alt="Facebook"/></a>&nbsp;Facebook<br/>
-  <a href="https://github.com/LaidiMohammed/laidimohhamed"><img src="https://cdn.simpleicons.org/github/8b949e" width="18" alt="Portfolio"/></a>&nbsp;<a href="https://github.com/LaidiMohammed/laidimohhamed">Portfolio</a>
+  <a href="https://laidimohhamed.vercel.app"><img src="assets/icons/palette.svg" width="18" alt="Portfolio"/></a>&nbsp;<a href="https://laidimohhamed.vercel.app">laidimohhamed.vercel.app</a>
 </p>
 
 ---
