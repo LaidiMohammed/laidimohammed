@@ -94,7 +94,6 @@
 | 🔐 [P1 — Ethical Hacking Audit](https://github.com/LaidiMohammed/m1-ethical-hacking-audit) | OWASP Juice Shop lab — rules of engagement, passive header/cookie checks, local-only testing |
 | 🎯 [P8 — CVE Vulnerability Analysis](https://github.com/LaidiMohammed/m1-cve-vulnerability-analysis) | 300 CVEs prioritized with NVD + CISA KEV + EPSS scoring |
 | 📈 [AI Log Anomaly Detection](https://github.com/LaidiMohammed/m1-ai-log-anomaly-detection) | Master 1 AI security project — anomaly detection in logs |
-| 🏠 [Ulys Immo](https://github.com/LaidiMohammed/ulys-immo) | Real-estate web application (Next.js, TypeScript) |
 | 🎨 [Portfolio](https://github.com/LaidiMohammed/laidimohhamed) | Personal portfolio — Next.js 16, GSAP + Lenis animations |
 
 ---
@@ -126,8 +125,7 @@ I'm always open to collaborations, freelance projects, research, or startup disc
   <a href="https://www.instagram.com/mohammed_ld_4"><img src="https://cdn.simpleicons.org/instagram/8b949e" width="18" alt="Instagram"/></a>&nbsp;mohammed_ld_4<br/>
   <a href="https://x.com/mohamed_ld_42"><img src="https://cdn.simpleicons.org/x/8b949e" width="18" alt="X"/></a>&nbsp;@mohamed_ld_42<br/>
   <a href="https://www.facebook.com/share/1BysrDA9pc/"><img src="https://cdn.simpleicons.org/facebook/8b949e" width="18" alt="Facebook"/></a>&nbsp;Facebook<br/>
-  <a href="https://github.com/LaidiMohammed/laidimohhamed"><img src="https://cdn.simpleicons.org/github/8b949e" width="18" alt="Portfolio"/></a>&nbsp;<a href="https://github.com/LaidiMohammed/laidimohhamed">Portfolio</a><br/>
-  <a href="https://github.com/LaidiMohammed/ulys-immo"><img src="https://cdn.simpleicons.org/github/8b949e" width="18" alt="Ulys Immo"/></a>&nbsp;<a href="https://github.com/LaidiMohammed/ulys-immo">Ulys Immo</a>
+  <a href="https://github.com/LaidiMohammed/laidimohhamed"><img src="https://cdn.simpleicons.org/github/8b949e" width="18" alt="Portfolio"/></a>&nbsp;<a href="https://github.com/LaidiMohammed/laidimohhamed">Portfolio</a>
 </p>
 
 ---
