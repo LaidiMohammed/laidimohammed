@@ -92,27 +92,27 @@
 <table>
   <tr>
     <td align="center" width="20%">
-      <a href="https://github.com/LaidiMohammed/m1-soc-agent-ai"><img src="assets/icons/bot.svg" width="42" alt="SOC AI Agent"/></a><br/>
+      <a href="https://github.com/LaidiMohammed/m1-soc-agent-ai"><img src="assets/icons/bot.svg" width="64" alt="SOC AI Agent"/></a><br/>
       <b><a href="https://github.com/LaidiMohammed/m1-soc-agent-ai">SOC AI Agent</a></b><br/>
       <sub>UNSW-NB15 agents compared · HITL</sub>
     </td>
     <td align="center" width="20%">
-      <a href="https://github.com/LaidiMohammed/m1-ethical-hacking-audit"><img src="assets/icons/bug.svg" width="42" alt="P1 Ethical Hacking Audit"/></a><br/>
+      <a href="https://github.com/LaidiMohammed/m1-ethical-hacking-audit"><img src="assets/icons/bug.svg" width="64" alt="P1 Ethical Hacking Audit"/></a><br/>
       <b><a href="https://github.com/LaidiMohammed/m1-ethical-hacking-audit">P1 Audit</a></b><br/>
       <sub>Juice Shop lab · local only</sub>
     </td>
     <td align="center" width="20%">
-      <a href="https://github.com/LaidiMohammed/m1-cve-vulnerability-analysis"><img src="assets/icons/crosshair.svg" width="42" alt="P8 CVE Analysis"/></a><br/>
+      <a href="https://github.com/LaidiMohammed/m1-cve-vulnerability-analysis"><img src="assets/icons/crosshair.svg" width="64" alt="P8 CVE Analysis"/></a><br/>
       <b><a href="https://github.com/LaidiMohammed/m1-cve-vulnerability-analysis">P8 CVE</a></b><br/>
       <sub>300 CVEs · NVD + KEV + EPSS</sub>
     </td>
     <td align="center" width="20%">
-      <a href="https://github.com/LaidiMohammed/m1-ai-log-anomaly-detection"><img src="assets/icons/activity.svg" width="42" alt="AI Log Anomaly Detection"/></a><br/>
+      <a href="https://github.com/LaidiMohammed/m1-ai-log-anomaly-detection"><img src="assets/icons/activity.svg" width="64" alt="AI Log Anomaly Detection"/></a><br/>
       <b><a href="https://github.com/LaidiMohammed/m1-ai-log-anomaly-detection">AI Log Anomaly</a></b><br/>
       <sub>Log anomaly detection</sub>
     </td>
     <td align="center" width="20%">
-      <a href="https://laidimohammed.vercel.app"><img src="assets/icons/palette.svg" width="42" alt="Portfolio"/></a><br/>
+      <a href="https://laidimohammed.vercel.app"><img src="assets/icons/palette.svg" width="64" alt="Portfolio"/></a><br/>
       <b><a href="https://laidimohammed.vercel.app">Portfolio</a></b><br/>
       <sub>laidimohammed.vercel.app</sub>
     </td>
